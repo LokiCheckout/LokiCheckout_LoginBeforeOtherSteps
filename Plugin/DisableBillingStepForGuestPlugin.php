@@ -5,7 +5,6 @@ namespace LokiCheckout\LoginBeforeOtherSteps\Plugin;
 
 use LokiCheckout\Core\Component\Checkout\Step\BillingStep\BillingStepViewModel;
 use LokiCheckout\LoginBeforeOtherSteps\Util\AllowStep;
-use Magento\Customer\Model\Session as CustomerSession;
 
 class DisableBillingStepForGuestPlugin
 {
