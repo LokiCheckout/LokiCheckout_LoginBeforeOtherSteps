@@ -9,6 +9,14 @@
         <plugin name="LokiCheckout_LoginBeforeOtherSteps::disableStepForGuest" type="LokiCheckout\LoginBeforeOtherSteps\Plugin\DisableBillingStepForGuestPlugin"/>
     </type>
 
+    <type name="LokiCheckout\Core\Controller\Index\Finalize">
+        <arguments>
+            <argument name="validators" xsi:type="array">
+                <item name="loginBeforeOtherSteps" xsi:type="object">LokiCheckout\LoginBeforeOtherSteps\Validator\LoggedInCustomerValidator</item>
+            </argument>
+        </arguments>
+    </type>
+
     <type name="Loki\Components\Observer\AddDomIdToBlock">
         <arguments>
             <argument name="blockNames" xsi:type="array">
