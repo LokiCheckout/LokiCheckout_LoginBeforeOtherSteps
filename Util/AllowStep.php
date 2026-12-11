@@ -7,6 +7,8 @@ use Magento\Customer\Model\Session as CustomerSession;
 
 class AllowStep
 {
+    public const SKIN = 'login-first';
+
     public function __construct(
         private readonly Config $config,
         private readonly CustomerSession $customerSession
@@ -15,8 +17,7 @@ class AllowStep
 
     public function isStepAllowed(): bool
     {
-        $currentTheme = $this->config->getTheme();
-        if ($currentTheme !== 'login-first') {
+        if ($this->config->getSkin() !== self::SKIN) {
             return true;
         }
 
