@@ -1,7 +1,7 @@
 # Enforce customer login when finalizing the login-first checkout
 
 - Date: 2026-12-11
-- Status: Accepted
+- Status: Superseded by 2026-12-12-relax-core-constraint.md
 
 ## Context
 The `login-first` skin requires visitors to login before they can access the shipping and billing steps. This was only
